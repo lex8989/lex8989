@@ -16,7 +16,7 @@
 
 ```text
 ┌──────────────────────────────────────────────┐
-│  role       : cybersecurity student (dual)   │
+│  role       : Cybersecurity Enthusiast       │
 │  location   : Germany                        │
 │  languages  : de · en · ar                   │
 │  mode       : studying · building · testing  │
