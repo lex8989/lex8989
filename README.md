@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:0b3d2e,100:00ff9c&height=220&section=header&text=CYBERSECURITY&fontSize=56&fontColor=00ff9c&fontAlignY=36&animation=twinkling&desc=Break%20it.%20Understand%20it.%20Fix%20it.&descSize=18&descAlignY=58&descColor=c9d1d9" alt="Banner" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=640&lines=%24+whoami;%3E+Cybersecurity Enthusiast;%24+nmap+--my-interests;%3E+vuln+management+%7C+osint+%7C+awareness;%24+echo+%22always+learning%22" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=640&lines=%24+whoami;%3E+Cybersecurity+Enthusiast;%24+nmap+--my-interests;%3E+vuln+management+%7C+osint+%7C+awareness;%24+echo+%22always+learning%22" alt="Typing animation" />
 </p>
 
 <p align="center">
